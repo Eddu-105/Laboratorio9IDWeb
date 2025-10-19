@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="layout">
+    <aside>
+      <div class="brand">Dashboard User</div>
+      <nav class="nav">
+        <a href="#">Inicio</a>
+        <a href="#">Archivos</a>
+        <a href="#">Mensajes</a>
+        <a href="#">Notificaciones</a>
+        <a href="#">Reportes</a>
+        <a href="#">Gráficos</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section class="topbar">
+        <h1>Resumen general</h1>
+        <div class="search">
+          <input type="search" placeholder="Buscar…">
+        </div>
+      </section>
+
+      <section class="cards">
+        <article class="card">
+          <div class="label">Ingresos</div>
+          <div class="kpi">$ 628</div>
+          <small class="label">Últimos 7 días</small>
+        </article>
+        <article class="card">
+          <div class="label">Compartidos</div>
+          <div class="kpi">2434</div>
+          <small class="label">Mes actual</small>
+        </article>
+        <article class="card">
+          <div class="label">Likes</div>
+          <div class="kpi">1259</div>
+          <small class="label">Tendencia +8%</small>
+        </article>
+        <article class="card">
+          <div class="label">Rating</div>
+          <div class="kpi">8.5</div>
+          <small class="label">Satisfacción</small>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2 style="margin:0 0 12px 0;">Actividad</h2>
+        <div class="fake-chart"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

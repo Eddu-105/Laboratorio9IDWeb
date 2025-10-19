@@ -1,0 +1,80 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-rows: auto 70vh auto auto;
+      grid-template-areas:
+        "header"
+        "hero"
+        "main"
+        "footer";
+      min-height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background-color: #333;
+      color: white;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .hero {
+      grid-area: hero;
+      background-color: lightgray;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      margin-bottom: 10px;
+    }
+
+    .hero button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #333;
+      color: white;
+      cursor: pointer;
+    }
+
+    main {
+      grid-area: main;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .seccion {
+      border: 1px solid #ccc; 
+      padding: 15px;             
+      margin: 5px;               
+      border-radius: 8px;        
+    }
+
+    footer {
+      grid-area: footer;
+      text-align: center;
+      background-color: #333;
+      color: white;
+      padding: 10px;
+    }
